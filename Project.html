@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Marketplace Expansion Services — Listing & Growth</title>
+  <style>
+    :root{--accent:#2563eb;--muted:#6b7280;--bg:#f8fafc;--card:#fff}
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; color:#0f172a; background:var(--bg); -webkit-font-smoothing:antialiased}
+    header{background:linear-gradient(90deg,#0ea5e9 0%,#2563eb 100%); color:white; padding:28px 20px}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    nav{display:flex;gap:16px;align-items:center;justify-content:space-between}
+    .logo{font-weight:700;letter-spacing:0.2px}
+    .nav-links{display:flex;gap:12px}
+    .nav-links a{color:rgba(255,255,255,0.95);text-decoration:none;padding:8px 12px;border-radius:8px}
+    .nav-links a:hover{background:rgba(255,255,255,0.08)}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;padding:40px 0}
+    .hero h1{font-size:28px;margin:0 0 8px}
+    .hero p{color:var(--muted);margin:0 0 16px}
+    .cta{display:flex;gap:12px}
+    .btn{background:var(--accent);color:white;padding:10px 14px;border-radius:10px;border:0;cursor:pointer}
+    .btn.secondary{background:transparent;color:white;border:1px solid rgba(255,255,255,0.14)}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,0.06)}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:28px 0}
+    .feature{padding:16px}
+    .services{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:28px 0}
+    .service{background:#fff;padding:16px;border-radius:10px}
+    .section-title{display:flex;align-items:center;justify-content:space-between}
+    .muted{color:var(--muted)}
+    footer{padding:24px 0;color:var(--muted);font-size:14px}
+
+    /* Tools area */
+    .tools{display:grid;grid-template-columns:1fr 460px;gap:18px}
+    .uploader{padding:12px}
+    .file-drop{border:2px dashed #e6eef9;border-radius:8px;padding:18px;text-align:center;background:linear-gradient(180deg, rgba(37,99,235,0.04), transparent)}
+    input[type=file]{display:none}
+    table{width:100%;border-collapse:collapse;margin-top:12px}
+    th,td{padding:8px;border-bottom:1px solid #eef2f7;text-align:left}
+    .inventory-summary{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
+    .pill{background:#f1f5f9;padding:10px;border-radius:8px}
+
+    /* Contact */
+    form{display:grid;gap:8px}
+    input,textarea,select{padding:10px;border-radius:8px;border:1px solid #e6eef9}
+
+    /* Responsive */
+    @media (max-width:900px){.hero{grid-template-columns:1fr;}.features{grid-template-columns:1fr 1fr}.services{grid-template-columns:1fr}.tools{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">MarketExpand</div>
+        <div class="nav-links">
+          <a href="#services">Services</a>
+          <a href="#tools">Tools</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+      <div class="hero">
+        <div>
+          <h1>Expand to Shein, Temu, Amazon, Etsy, TikTok & more — without the headaches</h1>
+          <p class="muted">We help sellers scale across marketplaces: listing optimization, inventory sync, catalog upload, brand store setup and marketplace-specific growth strategies.</p>
+          <div class="cta">
+            <button class="btn" onclick="scrollToSection('contact')">Get a Free Consultation</button>
+            <button class="btn secondary" onclick="scrollToSection('tools')">Try Demo Tools</button>
+          </div>
+          <div style="margin-top:18px" class="card">
+            <strong>Core outcomes:</strong>
+            <ul class="muted" style="margin:8px 0 0;padding-left:18px">
+              <li>Faster listing & product uploads</li>
+              <li>Centralized inventory & price sync</li>
+              <li>Marketplace-ready title & SEO optimization</li>
+            </ul>
+          </div>
+        </div>
+        <div>
+          <div class="card">
+            <h3 style="margin:0 0 8px">Quick Demo — Upload & Preview</h3>
+            <div class="uploader">
+              <label class="file-drop" for="fileInput" id="dropzone">Click or drop a CSV file (title,sku,price,qty)</label>
+              <input id="fileInput" type="file" accept=".csv" />
+              <div id="uploadInfo" style="margin-top:12px" class="muted">No file uploaded</div>
+              <div id="previewArea"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="services">
+      <div class="section-title">
+        <h2>Services we offer</h2>
+        <div class="muted">From listing to launch — end-to-end support</div>
+      </div>
+      <div class="services">
+        <div class="service">
+          <h4>Listing & Title Optimization</h4>
+          <p class="muted">Marketplace-specific titles, bullets, and SEO to improve discoverability and conversion.</p>
+        </div>
+        <div class="service">
+          <h4>Inventory Management</h4>
+          <p class="muted">Centralized stock control with scheduled syncs to prevent oversells.</p>
+        </div>
+        <div class="service">
+          <h4>Bulk Product Uploads</h4>
+          <p class="muted">CSV or API-based ingestion, validation, and marketplace mapping.</p>
+        </div>
+        <div class="service">
+          <h4>Brand Store Setup</h4>
+          <p class="muted">Create or optimize brand storefronts on Amazon, Shein, Temu & more.</p>
+        </div>
+        <div class="service">
+          <h4>Listing Monitoring & Alerts</h4>
+          <p class="muted">Track delistings, price changes, and policy violations with alerts.</p>
+        </div>
+        <div class="service">
+          <h4>Marketing Support</h4>
+          <p class="muted">PPC guidance, promotions, and conversion optimization tailored to each marketplace.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="tools">
+      <div class="section-title"><h2>Free tools (demo)</h2><div class="muted">Use these to simulate listing & inventory workflows</div></div>
+      <div class="tools">
+        <div class="card">
+          <h3>CSV Product Preview & Validation</h3>
+          <p class="muted">Upload a CSV containing: title,sku,price,qty and we’ll parse + validate it.</p>
+          <div id="validationResult"></div>
+          <div id="tableWrapper"></div>
+          <div style="margin-top:12px">
+            <button class="btn" id="simulateSync">Simulate Inventory Sync</button>
+            <span id="syncStatus" class="muted" style="margin-left:12px"></span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Contact & Request Custom Quote</h3>
+          <p class="muted">Share your marketplace mix and pain points. We'll reach out within 24 hours.</p>
+          <form id="contactForm">
+            <input id="name" placeholder="Your name" required />
+            <input id="email" placeholder="Work email" required />
+            <select id="platforms" multiple size="4">
+              <option>Amazon</option>
+              <option>eBay</option>
+              <option>Etsy</option>
+              <option>Shein</option>
+              <option>Temu</option>
+              <option>TikTok Shop</option>
+            </select>
+            <textarea id="message" rows="4" placeholder="Tell us your main pain points (inventory, listing, uploads...)" required></textarea>
+            <div style="display:flex;gap:8px;align-items:center">
+              <button type="submit" class="btn">Send Request</button>
+              <div id="contactStatus" class="muted"></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" style="margin-top:24px">
+      <div class="section-title"><h2>Pricing (example)</h2><div class="muted">Flexible plans for small sellers to enterprise</div></div>
+      <div class="features">
+        <div class="card feature">
+          <h4>Starter</h4>
+          <div class="muted">Best for 1-2 marketplaces</div>
+          <p style="margin:8px 0">Listing help, weekly syncs, email support</p>
+          <div class="pill">₹5,999 / month</div>
+        </div>
+        <div class="card feature">
+          <h4>Growth</h4>
+          <div class="muted">3-4 marketplaces</div>
+          <p style="margin:8px 0">Daily syncs, title optimization, basic PPC</p>
+          <div class="pill">₹14,999 / month</div>
+        </div>
+        <div class="card feature">
+          <h4>Enterprise</h4>
+          <div class="muted">Custom workflows & SLA</div>
+          <p style="margin:8px 0">SLA, dedicated manager, custom integrations</p>
+          <div class="pill">Custom pricing</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:28px">
+      <div class="section-title"><h2>Contact</h2><div class="muted">Ready to expand? Let's talk</div></div>
+      <div class="card">
+        <form id="contactForm2">
+          <input id="cname" placeholder="Company / Your name" required />
+          <input id="cemail" placeholder="Work email" required />
+          <input id="cphone" placeholder="Phone (optional)" />
+          <textarea id="cmessage" rows="4" placeholder="How can we help?" required></textarea>
+          <div style="display:flex;gap:8px;align-items:center;margin-top:8px">
+            <button class="btn" type="submit">Request Callback</button>
+            <div id="cstatus" class="muted"></div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <footer style="margin-top:32px">
+      <div class="container" style="padding:0">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap">
+          <div>© MarketExpand — Marketplace growth & operations.</div>
+          <div class="muted">Built as a demo. Save this page as <code>index.html</code> and open in a browser to try.</div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    // Helpers
+    function scrollToSection(id){document.getElementById(id).scrollIntoView({behavior:'smooth'})}
+
+    // File upload & CSV parse
+    const fileInput = document.getElementById('fileInput')
+    const dropzone = document.getElementById('dropzone')
+    const uploadInfo = document.getElementById('uploadInfo')
+    const previewArea = document.getElementById('previewArea')
+    const validationResult = document.getElementById('validationResult')
+    const tableWrapper = document.getElementById('tableWrapper')
+    const simulateSyncBtn = document.getElementById('simulateSync')
+    const syncStatus = document.getElementById('syncStatus')
+
+    dropzone.addEventListener('click', ()=>fileInput.click())
+    dropzone.addEventListener('dragover', (e)=>{e.preventDefault();dropzone.style.opacity=0.9})
+    dropzone.addEventListener('dragleave', ()=>dropzone.style.opacity=1)
+    dropzone.addEventListener('drop', (e)=>{e.preventDefault();fileInput.files = e.dataTransfer.files; handleFile(fileInput.files[0])})
+    fileInput.addEventListener('change', ()=>handleFile(fileInput.files[0]))
+
+    function handleFile(file){
+      if(!file){return}
+      uploadInfo.textContent = `Uploaded: ${file.name} — parsing...`
+      const reader = new FileReader()
+      reader.onload = function(e){
+        const text = e.target.result
+        const rows = text.split(/\r?\n/).filter(r=>r.trim())
+        const parsed = rows.map(r=>r.split(',').map(c=>c.trim()))
+        const headers = parsed[0] || []
+        const data = parsed.slice(1).map(cols => ({title: cols[0]||'', sku: cols[1]||'', price: cols[2]||'', qty: cols[3]||''}))
+        renderPreview(headers, data)
+      }
+      reader.readAsText(file)
+    }
+
+    function renderPreview(headers, data){
+      previewArea.innerHTML = ''
+      validationResult.innerHTML = ''
+      // Simple validation
+      const hasRequired = data.length && data.every(d=>d.title && d.sku && d.price!==undefined && d.qty!==undefined)
+      const validCount = data.filter(d=>d.title && d.sku && !isNaN(Number(d.price)) && !isNaN(Number(d.qty))).length
+      validationResult.innerHTML = `<div class=muted>Rows: ${data.length} • Valid: ${validCount}</div>`
+
+      // Table
+      if(data.length===0){tableWrapper.innerHTML='<div class=muted>No products found in file</div>';return}
+      const table = document.createElement('table')
+      const thead = document.createElement('thead')
+      thead.innerHTML = '<tr><th>Title</th><th>SKU</th><th>Price</th><th>Qty</th></tr>'
+      table.appendChild(thead)
+      const tbody = document.createElement('tbody')
+      data.slice(0,100).forEach(row=>{const tr=document.createElement('tr');tr.innerHTML=`<td>${escapeHtml(row.title)}</td><td>${escapeHtml(row.sku)}</td><td>${escapeHtml(row.price)}</td><td>${escapeHtml(row.qty)}</td>`;tbody.appendChild(tr)})
+      table.appendChild(tbody)
+      tableWrapper.innerHTML=''
+      tableWrapper.appendChild(table)
+
+      // Summary
+      const totalQty = data.reduce((s,r)=>s + (Number(r.qty)||0),0)
+      const avgPrice = (data.reduce((s,r)=>s + (Number(r.price)||0),0) / Math.max(1,data.length)).toFixed(2)
+      const summary = document.createElement('div')
+      summary.className = 'inventory-summary'
+      summary.innerHTML = `<div class=pill>Total SKUs: ${data.length}</div><div class=pill>Total Qty: ${totalQty}</div><div class=pill>Avg Price: ${avgPrice}</div>`
+      previewArea.appendChild(summary)
+
+      // store last parsed
+      window.lastParsed = data
+      uploadInfo.textContent = `Preview loaded — ${data.length} rows` 
+    }
+
+    function escapeHtml(s){if(!s) return '' ; return s.replace(/[&<>"']/g, (m)=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]))}
+
+    simulateSyncBtn.addEventListener('click', ()=>{
+      if(!window.lastParsed){syncStatus.textContent='Upload a CSV first to simulate.';return}
+      syncStatus.textContent='Syncing...'
+      simulateSyncBtn.disabled=true
+      // fake API call
+      setTimeout(()=>{
+        const success = Math.random()>0.12 // 88% success
+        if(success){syncStatus.textContent='Sync complete — no mismatches detected.'} else {syncStatus.textContent='Partial failure — 12 items failed. Check logs.'}
+        simulateSyncBtn.disabled=false
+      },1200)
+    })
+
+    // Contact form handling (save to localStorage as demo)
+    const contactForm = document.getElementById('contactForm')
+    contactForm.addEventListener('submit', (e)=>{
+      e.preventDefault()
+      const name = document.getElementById('name').value.trim()
+      const email = document.getElementById('email').value.trim()
+      const platforms = Array.from(document.getElementById('platforms').selectedOptions).map(o=>o.value)
+      const message = document.getElementById('message').value.trim()
+      if(!name||!email||!message){document.getElementById('contactStatus').textContent='Please fill all required fields';return}
+      saveSubmission({name,email,platforms,message,ts:new Date().toISOString()})
+      document.getElementById('contactStatus').textContent='Request sent. We will contact you within 24 hours.'
+      contactForm.reset()
+    })
+
+    const contactForm2 = document.getElementById('contactForm2')
+    contactForm2.addEventListener('submit', (e)=>{e.preventDefault();
+      const obj={name:document.getElementById('cname').value.trim(),email:document.getElementById('cemail').value.trim(),phone:document.getElementById('cphone').value.trim(),message:document.getElementById('cmessage').value.trim(),ts:new Date().toISOString()}
+      saveSubmission(obj)
+      document.getElementById('cstatus').textContent='Thanks — we will call you soon.'
+      contactForm2.reset()
+    })
+
+    function saveSubmission(obj){
+      const list = JSON.parse(localStorage.getItem('mx_submissions')||'[]')
+      list.unshift(obj)
+      localStorage.setItem('mx_submissions', JSON.stringify(list))
+      // for demo, also log to console
+      console.log('Saved submission', obj)
+    }
+
+    // Quick admin view: press key A then V to open dashboard (demo)
+    document.addEventListener('keydown', (e)=>{
+      if(e.key==='v' && e.altKey){openAdmin()}
+    })
+
+    function openAdmin(){
+      const list = JSON.parse(localStorage.getItem('mx_submissions')||'[]')
+      const w = window.open('', '_blank', 'width=700,height=600')
+      w.document.write('<h3>Saved Submissions (demo)</h3>')
+      if(!list.length){w.document.write('<div>No submissions yet</div>')} else {
+        w.document.write('<ul>')
+        list.forEach(s=>{w.document.write('<li><strong>'+escapeHtml(s.name||s.email)+'</strong> • '+escapeHtml((s.platforms||s.message||'').toString())+' • '+escapeHtml(s.ts)+'</li>')})
+        w.document.write('</ul>')
+      }
+    }
+
+    // Instructions: show small tooltip on load
+    window.addEventListener('load', ()=>{
+      setTimeout(()=>alert('Demo loaded — upload a CSV (title,sku,price,qty) to preview products. Use Alt+V to view saved contact submissions.'),400)
+    })
+  </script>
+</body>
+</html>
